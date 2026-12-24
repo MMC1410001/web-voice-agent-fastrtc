@@ -1,0 +1,22 @@
+# Pipecat Framework and Core Dependencies
+pipecat-ai[deepgram,openai]
+
+# Flask for API endpoints
+flask>=3.0.0
+flask-cors>=4.0.0
+waitress>=3.0.0
+
+# MongoDB
+pymongo>=4.6.0
+
+# Environment and Configuration
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
+# Google Services (for TTS and potentially Gemini)
+google-cloud-texttospeech>=2.16.0
+google-generativeai>=0.3.0
+
+# Utilities
+asyncio>=3.4.3
+
